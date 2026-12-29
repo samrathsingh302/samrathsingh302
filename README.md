@@ -6,7 +6,7 @@ I'm a final-year Computer Science with AI student at the University of Leeds. I'
 
 **[Testing two AI models that find cells in tissue images](https://github.com/samrathsingh302/pannuke-hovernet-vs-cellvit-sam-h)**
 
-My dissertation. I ran two published models on 2,722 images. One scored far above its own paper, so I checked its training data. It had already seen about 90% of the test images, so the scores aren't a fair comparison, and I reported that.
+My dissertation. I ran two published models on 2,722 images. One scored far above its own paper, so I checked its training data. It had trained on 90% of the full dataset, including most of the test images, so the scores aren't a fair comparison, and I reported that.
 
 **[MonkMode](https://github.com/samrathsingh302/monkmode)**
 
